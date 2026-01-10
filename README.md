@@ -43,6 +43,8 @@ This project presents a comprehensive pipeline for distinguishing **AI‑generat
 
 ### Section 1 – Imports, Dataset Load, and Sampling
 Essential libraries are imported, the dataset is loaded, and a reproducible sample of 1000 images is drawn.
+<img width="1879" height="781" alt="image" src="https://github.com/user-attachments/assets/50fe29fa-bf92-4e0c-a8c5-c418ba8b8be8" />
+
 
 ### Section 2 – Inference Loop and Core Metrics
 Images are preprocessed, passed through the model, predictions mapped to binary labels, results saved to CSV, and accuracy/precision computed.
@@ -58,9 +60,13 @@ The top 10 most confident misclassifications are extracted and displayed for dia
 
 ### Section 6 – Visualizing Real→Fake Misclassifications
 Real images misclassified as fake are displayed with confidence annotations.
+<img width="1014" height="462" alt="image" src="https://github.com/user-attachments/assets/2babbd82-ccf5-46a5-9689-a4f005d1f17e" />
+
 
 ### Section 7 – Visualizing Fake→Real Misclassifications
 AI‑generated images misclassified as real are displayed similarly.
+<img width="1015" height="462" alt="image" src="https://github.com/user-attachments/assets/d9df2c4c-10d3-4f8d-b7ae-7a19cdfea107" />
+
 
 ### Section 8 – Gemini Analysis on Fake→Real Errors
 Gemini is prompted to classify and explain misclassified fake images predicted as real.
@@ -77,5 +83,6 @@ A richer forensic prompt elicits detailed explanations of texture, lighting, ana
 This pipeline demonstrates a holistic approach to deepfake detection: combining machine learning inference, statistical rigor, visual diagnostics, and generative AI reasoning. It is technically sound, reproducible, and aligned with professional best practices in AI evaluation and interpretability.
 
 ---
+![Uploading image.png…]()
 
 
