@@ -83,6 +83,6 @@ A richer forensic prompt elicits detailed explanations of texture, lighting, ana
 This pipeline demonstrates a holistic approach to deepfake detection: combining machine learning inference, statistical rigor, visual diagnostics, and generative AI reasoning. It is technically sound, reproducible, and aligned with professional best practices in AI evaluation and interpretability.
 
 ---
-![Uploading image.png…]()
+
 
 
